@@ -1,0 +1,15 @@
+[package]
+name = "linset"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "linset"
+path = "src/main.rs"
+
+[dependencies]
+linset-core = { path = "../linset-core" }
+ratatui = { version = "0.28", features = ["crossterm"], default-features = false }
+crossterm = { version = "0.28", features = ["event-stream"] }
+portable-pty = "0.9"
+color-eyre = "0.6"

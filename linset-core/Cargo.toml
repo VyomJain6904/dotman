@@ -1,0 +1,12 @@
+[package]
+name = "linset-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+include_dir = "0.7"
+dirs = "5"
+color-eyre = "0.6"
+portable-pty = "0.9"
+strip-ansi-escapes = "0.2.1"
